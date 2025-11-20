@@ -1,0 +1,17 @@
+{% extends "index.html" %}
+
+{% block index %}
+
+<table border="" style="border: 1px solid #df19d5; font-size: 25px;">
+    <caption>Статистика</caption>
+    {% for item in publishers %}
+    <tr>
+        <td>Издательство: {{ item.name }}</td>
+        <td>Количество: {{ item.book_count }}</td>
+    </tr>
+    {% empty %}
+    <p>Не найдено</p>
+    {% endfor %}
+</table>
+
+{% endblock %}
